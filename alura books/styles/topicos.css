@@ -1,0 +1,49 @@
+.topicos{
+    background: var(--azul-degrade);
+    text-align: center;
+    
+}
+
+.topicos_titulo{
+    color: var(--branco-principal);
+    font-weight: 300;
+    padding: 1em 0;
+    margin-bottom: 1em;
+}
+
+.topicos_lista{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.topico_item{
+    margin: 1.5em 0.5em;
+}
+
+.topico_link{
+    color: var(--branco-principal);
+    padding: 1em;
+    background-color: var(--amarelo-segundario);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+@media screen and (min-width:1024px){
+    .topicos_titulo{
+        font-size: 24px;
+    }
+
+    .topico_link{
+        font-size: 24px;
+        display: block;
+      
+    }
+  
+}
+
+@media screen and (min-width: 1728px){
+    .topicos{
+        padding: 1em 30vw 3em 30vw;
+    }
+}

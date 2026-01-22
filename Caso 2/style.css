@@ -1,0 +1,114 @@
+@import url(detetive.css);
+:root{
+ --cor-borda: #ff3131;
+ --cor-borda2: #fa6559;
+}
+
+body{
+    background-color: #343434;
+    color: #f4f4f4;
+    font-family: "Rubik", sans-serif;
+    font-weight: 500;
+    height: 844px;
+}
+
+.titulo{
+    background-color: #000000;
+    padding: 32px 0;
+    text-align: center;
+    font-size: 20px;
+    width: 100%;
+}
+
+
+.lista{
+    margin-top: 10em;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.lista_itens2{
+    margin-top: 50px;
+    
+}
+
+.lista_links{
+    text-decoration: none;
+    color: #f4f4f4;
+    margin-top: 20px;
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #000000;
+    border-radius: 10px;
+    border: 10px solid var(--cor-borda);
+    border: 2px solid var(--cor-borda);
+}
+
+
+
+.imagem_detetive{
+    width: 50%;
+}
+.rodape{
+    text-align: center;
+    background-color: var(--cor-borda);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+
+.c1_texto{
+    margin-top: 50px;
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #000000;
+    border-radius: 10px;
+    border: 2px solid var(--cor-borda);
+}
+
+.retorno_botao{
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #000000;
+    border-radius: 10px;
+    border: 2px solid var(--cor-borda);
+    text-decoration: none;
+    color: #f4f4f4;
+    position: absolute;
+    margin-left: 5px;
+}
+
+.c2_texto{
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #000000;
+    border-radius: 10px;
+    border: 2px solid var(--cor-borda2);
+    margin-top: 5px;
+}
+
+.c3_texto{
+    margin-top: 5px;
+}
+
+.c4_texto{
+    margin-top: 50px;
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #000000;
+    border-radius: 10px;
+    border: 2px solid var(--cor-borda);
+}
+
+.retorno_botao2{
+     text-align: center;
+    padding: 15px 10px;
+    background-color: #000000;
+    border-radius: 10px;
+    border: 2px solid var(--cor-borda);
+    text-decoration: none;
+    color: #f4f4f4;
+    margin-left: 5px;
+}

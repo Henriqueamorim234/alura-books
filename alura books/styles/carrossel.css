@@ -1,0 +1,139 @@
+.carrossel_titulo{
+    color: var(--amarelo-segundario);
+    background-color: var(--branco-principal);
+    text-align: center;
+    text-transform: uppercase;
+    padding: 1em 0 0.5em 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.swiper-slide img{
+    width: 100%;
+    
+}
+
+.swiper-button-prev, .swiper-button-next{
+    display: none;
+    color: var(--azul-degrade);
+}
+
+.swiper-pagination{
+    position: initial;
+    margin: 0.5em 0;    
+}
+
+.card_descricao{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5em;
+}
+
+.card_botoes{
+    display: flex;
+    justify-content: space-between;
+}
+
+.botoes{
+ display: flex;
+}
+
+.card{
+    background: var(--branco-principal);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    margin: 1em;
+    padding: 1em;
+}
+
+.descricao_titulo{
+    color: var(--amarelo-segundario);
+    font-weight: 700;
+}
+
+.descricao_titulo_livro{
+    color: var(--azul);
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0.5em 0;
+}
+
+.descricao_paragrafo{
+    font-size: 14px;
+}
+
+.botao_item{
+    margin: 0 0.5em;
+}
+
+.botao_ancora{
+background-color: var(--amarelo-segundario);
+padding: 1em 2.2em;
+font-weight: 700;
+color: var(--branco-principal);
+text-decoration: none;
+}
+
+.botoes {
+ align-items: center;
+}
+
+.estrela{
+    padding-bottom: 0.5em;
+}
+
+@media screen and (min-width: 1024px){
+    .carrossel_titulo{
+        font-size: 26px;
+    }
+
+    .swiper-pagination{
+        margin: 2em 0 3em 0;
+    }
+
+   .swiper{
+    width: 60%;
+   }
+
+   .swiper-button-prev, .swiper-button-next{
+    display: block;
+    top: 37%;
+   }
+
+   .card{
+    width: 50%;
+    margin: 2em auto;
+   }
+}
+
+@media screen and (min-width: 1728px){
+.carrossel_container{
+ display: flex  ;
+margin: 0 20vw 3em 20vw;
+align-items: center;
+}
+
+  .swiper-pagination{
+        margin: 1em 0;
+    }
+    .swiper{
+    width: 50%;
+   }
+
+   .descricao_titulo{
+    font-size: 32px;
+   }
+
+   .descricao{
+    margin-right: 2em;
+   }
+
+   .descricao_paragrafo{
+    font-size: 16px;
+   }
+
+   .card{
+    width: 60%;
+    margin-left: 4em;
+   }
+}

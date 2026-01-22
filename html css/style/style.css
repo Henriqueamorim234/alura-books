@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+  --cor-primaria: #000000;
+  --cor-segundaria: #f6f6f6;
+  --cor-terciaria: #22d4fd;
+  --cor-botao: #272727;
+
+  --fonte-primaria: "Krona One", sans-serif;
+  --fonte-segundaria: "Montserrat", sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.cabeca{
+    padding: 2% 0 0 8%;
+    font-size: 2rem;
+}
+
+.cabeca_menu{
+    display: flex;
+    gap: 80px;
+    
+}
+
+.cabeca_menu_link{
+        font-family: var(--fonte-segundaria);
+        font-weight: 600;
+        font-size: 1,5rem;
+        color: var(--cor-terciaria);
+        text-decoration: none;
+}
+
+body {
+    
+    box-sizing: border-box;
+    background-color: var(--cor-primaria);
+    color: var(--cor-segundaria); 
+ 
+}
+  .destaque{
+        color: var(--cor-terciaria);
+  }
+  .apresentacao{
+     padding: 8% 8%;
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 82px;
+}
+ 
+.texto{ 
+ width: 50%;
+ display: flex;
+ flex-direction: column;
+ gap: 40px;
+
+}
+.Eleve{
+    font-size:  2.25rem;;
+    font-family: var(--fonte-primaria);
+    }
+
+.para{
+ font-size: 1,5rem;   
+ font-family: var(--fonte-segundaria);
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+.butao__link{
+    width: 50%;
+    text-align: center;
+    padding: 30px 0;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: var(--cor-segundaria);
+    font-family: var(--fonte-segundaria);
+    font-weight: 600;
+    border: 2px solid var(--cor-terciaria);
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.butao__link:hover {
+    background-color: var(--cor-botao);
+}
+
+.final{
+ background-color: var(--cor-terciaria);
+ text-align: center;
+ padding: 24px;
+ color: var(--cor-primaria);
+ font-family: var(--fonte-segundaria);
+ font-size: 1.5rem;
+}
+
+.titulo_links{
+font-family: var(--fonte-primaria);
+font-weight: 400;
+font-size: 1.5rem;
+font-weight: 400;
+}
+
+.texto_para{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+     font-size: 1.5rem;   
+ font-family: var(--fonte-segundaria);
+ padding: 2% 3% 0 0;
+}
+
+.imagem_curso{
+    width: 50%;
+}
+
+@media (max-width:1200px ){
+    .cabeca{
+        padding: 10% 0% 8% 8%;
+       
+    }
+    .cabeca_menu{
+        justify-content: center;
+    }
+   
+    .apresentacao{
+        flex-direction: column-reverse;
+        padding: 8% 5%;
+    }
+    .texto{
+        width: auto;
+    }
+}
